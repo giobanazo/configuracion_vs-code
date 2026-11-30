@@ -1,0 +1,31 @@
+{
+	"files.autoSave": "afterDelay",
+	"workbench.sideBar.location": "right",
+	"editor.minimap.enabled": false,
+	"editor.hideCursorInOverviewRuler": true,
+	"breadcrumbs.enabled": false,
+	"editor.folding": false,
+	"editor.glyphMargin": false,
+	"workbench.statusBar.visible": false,
+	"workbench.activityBar.location": "hidden",
+	"window.menuBarVisibility": "hidden",
+	"window.commandCenter": false,
+	"workbench.layoutControl.enabled": false,
+	"workbench.editor.editorActionsLocation": "hidden",
+	"window.title": "${rootName}",
+
+	"editor.fontFamily": "'JetBrains Mono', monospace",
+	"editor.fontLigatures": true,
+	"editor.cursorBlinking": "expand",
+	"editor.cursorSmoothCaretAnimation": "on",
+
+	"editor.insertSpaces": false,
+	"editor.tabSize": 2,
+	"editor.indentSize": "tabSize",
+	"editor.detectIndentation": false,
+
+	"workbench.iconTheme": "material-icon-theme",
+	"workbench.colorTheme": "One Dark Pro Night Flat",
+	"oneDarkPro.vivid": true,
+	"oneDarkPro.bold": true,
+}
