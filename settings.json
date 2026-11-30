@@ -22,7 +22,6 @@
 	"editor.insertSpaces": false,
 	"editor.tabSize": 2,
 	"editor.indentSize": "tabSize",
-	"editor.detectIndentation": false,
 
 	"workbench.iconTheme": "material-icon-theme",
 	"workbench.colorTheme": "One Dark Pro Night Flat",
