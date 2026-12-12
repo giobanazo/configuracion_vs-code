@@ -18,6 +18,8 @@
 	"editor.fontLigatures": true,
 	"editor.cursorBlinking": "expand",
 	"editor.cursorSmoothCaretAnimation": "on",
+	"editor.stickyScroll.enabled": false,
+	"workbench.tree.enableStickyScroll": false,
 
 	"editor.insertSpaces": false,
 	"editor.tabSize": 2,
