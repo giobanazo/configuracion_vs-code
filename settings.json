@@ -25,6 +25,9 @@
 	"editor.tabSize": 2,
 	"editor.indentSize": "tabSize",
 
+	"editor.guides.bracketPairs": true,
+	"editor.guides.bracketPairsHorizontal": false,
+
 	"workbench.iconTheme": "material-icon-theme",
 	"workbench.colorTheme": "One Dark Pro Night Flat",
 	"oneDarkPro.vivid": true,
